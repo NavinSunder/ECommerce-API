@@ -1,0 +1,29 @@
+
+# Environment variables
+.env
+.env.*
+
+# Virtual environment
+EcommerceEnv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Test and temporary files
+1.txt
+testDB.py
+test_password.py
+test_schema.py
+
+# Test cache
+.pytest_cache/
